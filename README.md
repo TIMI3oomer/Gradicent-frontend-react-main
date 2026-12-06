@@ -1,6 +1,13 @@
-# Binder
+# 📒 Binder — Gradicent Frontend
 
-A modern frontend application built for **Gradient** as part of a real-world production product. The project was initially developed using **JavaScript** and was later refactored to **React** with **TypeScript** to improve maintainability, scalability, and developer experience.
+![React](https://img.shields.io/badge/React_18-20232A?logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?logo=reactquery&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+A modern frontend application built for **Gradicent** as part of a real-world production product. The project was initially developed using **JavaScript** and was later refactored to **React** with **TypeScript** to improve maintainability, scalability, and developer experience.
 
 > **Note:** This repository contains only the frontend implementation. The backend was developed separately and is not included.
 
@@ -27,12 +34,14 @@ Binder is a production-ready web application that communicates with an existing 
 
 ## Tech Stack
 
-* React
-* TypeScript
-* JavaScript
-* HTML5
-* CSS3
-* REST APIs
+| Area | Tools |
+|------|-------|
+| UI | React 18, TypeScript, Vite, Framer Motion, Lucide / Phosphor icons |
+| Data | TanStack Query, TanStack Virtual, Axios (REST APIs) |
+| State | Zustand, React Context |
+| Forms | React Hook Form + Zod validation |
+| Charts & dates | Recharts, date-fns, React Day Picker |
+| Deploy | Vercel |
 
 ---
 
@@ -83,9 +92,9 @@ src/
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/binder.git
+git clone https://github.com/TIMI3oomer/Gradicent-frontend-react-main.git
 
-cd binder
+cd Gradicent-frontend-react-main
 
 npm install
 
